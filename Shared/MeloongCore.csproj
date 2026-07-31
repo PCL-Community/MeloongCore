@@ -37,12 +37,8 @@
 	</ItemGroup>
 
 	<ItemGroup>
-		<Reference Include="ThrottleDebounce">
-			<HintPath>..\..\Plain Craft Launcher 2\Resources\ThrottleDebounce.dll</HintPath>
-		</Reference>
-		<Reference Include="Newtonsoft.Json">
-			<HintPath>..\..\Plain Craft Launcher 2\Resources\Newtonsoft.Json.dll</HintPath>
-		</Reference>
+		<PackageReference Include="ThrottleDebounce" Version="2.0.2" />
+		<PackageReference Include="Newtonsoft.Json" Version="13.0.4" />
 	</ItemGroup>
 
 	<PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|AnyCPU'">

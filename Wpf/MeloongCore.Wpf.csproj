@@ -42,9 +42,7 @@
 	</ItemGroup>
 
 	<ItemGroup>
-		<Reference Include="Newtonsoft.Json">
-			<HintPath>..\..\Plain Craft Launcher 2\Resources\Newtonsoft.Json.dll</HintPath>
-		</Reference>
+		<PackageReference Include="Newtonsoft.Json" Version="13.0.4" />
 	</ItemGroup>
 
 	<ItemGroup>
